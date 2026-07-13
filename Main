@@ -36,8 +36,68 @@ public class Main {
         } while (opcion != 4);
     }
 
+    // ==========================================
+    // EJERCICIO 1
+    // ==========================================
+    public static void ejercicio1() {
+        System.out.println("\n--- Ejercicio 1: Invertir mitades ---");
+        System.out.print("Ingrese el tamaño del vector (preferiblemente par): ");
+        int n = scanner.nextInt();
 
+        int[] v = new int[n];
+        System.out.println("Ingrese los " + n + " elementos del vector:");
+        for (int i = 0; i < n; i++) {
+            System.out.print("v[" + i + "]: ");
+            v[i] = scanner.nextInt();
+        }
+
+        System.out.print("v original = ");
+        imprimirVector(v);
+
+        int mitad = n / 2;
+
+        // Invertir la primera mitad
+        for (int i = 0; i < mitad / 2; i++) {
+            int temp = v[i];
+            v[i] = v[mitad - 1 - i];
+            v[mitad - 1 - i] = temp;
+        }
+
+        // Invertir la segunda mitad
+        int inicioSegunda = mitad;
+        int longitudSegunda = n - mitad;
+        for (int i = 0; i < longitudSegunda / 2; i++) {
+            int temp = v[inicioSegunda + i];
+            v[inicioSegunda + i] = v[n - 1 - i];
+            v[n - 1 - i] = temp;
+        }
+
+        System.out.print("v invertido = ");
+        imprimirVector(v);
+    }
+
+    private static void imprimirVector(int[] v) {
+        for (int num : v) {
+            System.out.print("[" + num + "]");
+        }
+        System.out.println();
+    }
+
+    // ==========================================
+    // EJERCICIO 2
+    // ==========================================
+    public static void ejercicio2()
+
+
+
+
+
+
+
+
+    // ==========================================
+    // EJERCICIO 3 (Incluye POO)
+    // ==========================================
     
     // Clase Alumno definida para cumplir con POO
-    static class Alumno {
        
