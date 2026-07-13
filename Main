@@ -1,0 +1,43 @@
+import java.util.Scanner;
+
+public class Main {
+
+    static Scanner scanner = new Scanner(System.in);
+
+    public static void main(String[] args) {
+        int opcion;
+        do {
+            System.out.println("\n" + "=".repeat(40));
+            System.out.println("           MENÚ DE EJERCICIOS");
+            System.out.println("=".repeat(40));
+            System.out.println("1. Ejercicio 1 (Invertir mitades de vector)");
+            System.out.println("2. Ejercicio 2 (Intercambiar min A y max B)");
+            System.out.println("3. Ejercicio 3 (Promedio alumnos - POO)");
+            System.out.println("4. Salir");
+            System.out.print("Seleccione una opción: ");
+            opcion = scanner.nextInt();
+
+            switch (opcion) {
+                case 1:
+                    ejercicio1();
+                    break;
+                case 2:
+                    ejercicio2();
+                    break;
+                case 3:
+                    ejercicio3();
+                    break;
+                case 4:
+                    System.out.println("Saliendo del programa...");
+                    break;
+                default:
+                    System.out.println("Opción no válida. Intente de nuevo.");
+            }
+        } while (opcion != 4);
+    }
+
+
+    
+    // Clase Alumno definida para cumplir con POO
+    static class Alumno {
+       
